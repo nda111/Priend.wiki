@@ -6,8 +6,8 @@
 | ---------- | ----------------- | :------------------------- | ----------------- |
 | 201736055  | Han-Jian          | luckywon88@gmail.com       | 010 ---- ----     |
 | 201835462  | Park-Haewon       | qkrgo_2@naver.com          | 010 ---- ----     |
-| 201736055  | Yu-Geunhyeok      | nda111@naver.com           | 010 ---- ----     |
-| 201736055  | Lee-Soyoung       | icsy9127@naver.com         | 010 ---- ----     |
+| 201835476  | Yu-Geunhyeok      | nda111@naver.com           | 010 ---- ----     |
+| 201835490  | Lee-Soyoung       | icsy9127@naver.com         | 010 ---- ----     |
 
 ### Project Title
 > Pet + Friend = **Priend**
