@@ -1,6 +1,6 @@
 # Contents
 
-## Ⅰ. Prologue
+## Ⅰ. [Prologue](https://github.com/nda111/Priend/wiki/Prologue)
 ### A. Project title
 ### B. Project Description
 ### C. Collaborators
