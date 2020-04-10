@@ -1,29 +1,46 @@
-# Welcome to the **Priend** wiki!
-## Proposal
+# Contents
 
-### Collaborators
-| ID         | Name                 | Email                      | Phone             |
-| ---------- | :------------------- | :------------------------- | :---------------- |
-| 201736055  | Han-Jian(한지안)     | luckywon88@gmail.com       | 010 ---- ----     |
-| 201835462  | Park-Haewon(박해원)  | qkrgo_2@naver.com          | 010 ---- ----     |
-| 201835476  | Yu-Geunhyeok(유근혁) | nda111@naver.com           | 010 ---- ----     |
-| 201835490  | Lee-Soyoung (이소영) | icsy9127@naver.com         | 010 ---- ----     |
+## Ⅰ. Prologue
+### A. Project title
+### B. Project Description
+### C. Collaborators
+<br>
 
-### Project Title 
-> Pet + Friend = **Priend**
+## Ⅱ. Proposal
+### A. Contents
+### B. Targeting Consumer
+### C. Key Features
+### D. Technology
+### E. Member Roles
+### F. Timeline
+<br>
 
-### Project Description
+## Ⅲ. Meeting Logs
+### April
+| SUN | MON | TUE | WED | THU | FRI | SAT |
+| --: | --: | --: | --: | --: | --: | --: |
+|     |     |     |   1 |   2 |   3 |   4 |
+|   5 |   6 |   7 |   8 |   9 |  10 |  11 |
+|  12 |  13 |  14 |  15 |  16 |  17 |  18 |
+|  19 |  20 |  21 |  22 |  23 |  24 |  25 |
+|  26 |  29 |  28 |  29 |  30 |     |     |
+<br>
 
+## Ⅳ. Progress
+### April
+| SUN | MON | TUE | WED | THU | FRI | SAT |
+| --: | --: | --: | --: | --: | --: | --: |
+|     |     |     |   1 |   2 |   3 |   4 |
+|   5 |   6 |   7 |   8 |   9 |  10 |  11 |
+|  12 |  13 |  14 |  15 |  16 |  17 |  18 |
+|  19 |  20 |  21 |  22 |  23 |  24 |  25 |
+|  26 |  29 |  28 |  29 |  30 |     |     |
+<br>
 
-### Targeting Consumer
+## Ⅴ. Presentation
+### 1. Proposal
+### 2. Final
+<br>
 
-### Contents
+## Ⅵ. Epilogue
 
-### Key Features
-
-### Technology
-
-### Member Roles
-
-### Timeline
-TODO: Make sure to clearly indicate how half of the project will be done by the mid-term progress presentation
