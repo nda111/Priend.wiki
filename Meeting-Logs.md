@@ -1,0 +1,107 @@
+# April 6th, 2020
+## Agenda: Decide what to make, Overall project schedule
+### 1. Topic
+- [ ] Travel scheduler
+- [ ] ~~Diary~~
+- [x] Companion animal managing app
+- [ ] Auto translation chatting
+- [ ] Bluetooth mouse expand
+
+### 2. Outline of Project
+- Member system
+- Health care (Weight, Photo, etc.)
+- Common sense about animals
+- Event notification (birthday, etc.)
+- Community for companions
+- - [ ] Only cat
+- - [x] All companion animals
+- Mark animal hospital on map
+
+### 3. Name on application
+- [ ] Cat + Weight = Caight
+- [x] Pet + Friend = Priend
+- [ ] ~Pet + With = Pith~~
+
+### 4. Overall schedule
+- Week 1:2 : Brainstorm
+- Week  :3 : Design app behavior, visual
+- Week 4:6 : Separate features
+- Week 7:9 : Debug, upload
+
+### 5. Roles before proposal presentation
+| Git wiki  | PPT       | Presentation |
+| :-------- | :-------- | :----------- |
+| 지안, 근혁 | 해원, 소영 | 근혁         |
+
+<br>
+
+# April 10th, 2020
+## Agenda: Organize info of Proposal PPT, GitHub wiki page
+### 1. Project Name
+> Pet + Friend = Priend
+
+### 2. Project Description
+> Mobile application for well-being of companion animal their companion.
+
+### 3. Expecting User
+> People living with companion animal(s)
+
+### 4. Contents
+- Childcare Handbook (with calendar in it)
+> Put image <br>
+> Vaccination report <br>
+> Record condition as video or picture <br>
+- Chart of Weight
+> Show their weight changes in a chart form.
+- Community System
+> Community for sharing information of companion animals.
+- Mark animal hospital around user
+> Let you know what animal hospital around you.
+
+### 5. Key Features
+- Childcare handbook
+- Database system
+- Android programming
+
+### 6. Technology for Implementation
+#### Back-end
+- PostgreSQL with **SQL**
+- ASP.NET Core with **C#**
+#### Front-end
+- Android with Java
+- CSHTML
+- HTML
+- CSS
+- JavaScript
+#### Tools
+- Visual Studio
+- Android Studio
+- Adobe Illustrator for design
+#### Additionals
+- GPS
+- Optical sensor
+
+### 7. Roles
+| 한지안        | 박해원 | 유근혁    | 이소영        |
+| :------------ | :----- | :-------  | :------------ |
+| Calendar      | Map    | Community | Account       |
+| App setting   | GUI    | DB        | App settings  |
+| Wiki          | PPT    | Wiki      | PPT           |
+| Server design | Server | Server    | Server design |
+
+### 8. Timeline
+| From.       | To.        | Do.                                            |
+| ----------- | ---------- | :--------------------------------------------- |
+|             | April 3rd  | Form a team                                    |
+| April 4th   | April 13th | Established topic, detail, schedule            |
+| April 14th  | April 20th | Design architecture                            |
+| April 21st  | April 23rd | Design GUI, database(for architecture)         |
+|             | April 22nd | Prososal presentation                          |
+| April 24th  | April 30th | Design components, database(for components)    |
+|             | May 1st    | Conform architecture, DB, interface, component |
+| May 4th     | May 8th    | Implementation, unit test                      |
+| May 9th     | May 22nd   | Mid-Term exam                                  |
+| May 23rd    | June 10th  | Implementation, unit test                      |
+| June 11th   | June 27th  | Alpha test                                     |
+| June 28th   | July 2nd   | Redundant 5d                                   |
+|             | July 3rd   | Final presentation                             |
