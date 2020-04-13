@@ -17,6 +17,11 @@ Community for sharing information of companion animals <br>
 For helping users to find animal hospitals around users represented by a map <br>
 ```
 
+## Targeting Consumer
+```
+People who living with companion animal(s)
+```
+
 ## Key features
 - Pet Diary
 - Database System
