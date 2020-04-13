@@ -13,13 +13,13 @@
 ### F. Timeline
 <br>
 
-## Ⅲ. Meeting Logs
+## Ⅲ. [Meeting Logs](https://github.com/nda111/Priend/wiki/Meeting-Logs)
 ### April
 | SUN | MON | TUE | WED | THU | FRI | SAT |
 | --: | --: | --: | --: | --: | --: | --: |
 | | | | 1 | 2 | 3 | 4 |
-| 5 | **[6](https://github.com/nda111/Priend/wiki/Meeting-Log:-April-10th,-2020)** | 7 | 8 | 9 | **[10](https://github.com/nda111/Priend/wiki/Meeting-Log:-April-10th,-2020)** | 11 |
-| 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| 5 | **[6](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-6th-2020)** | 7 | 8 | 9 | **[10](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-10th-2020)** | 11 |
+| 12 | **[13](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-13th-2020)** | 14 | 15 | 16 | 17 | 18 |
 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
 | 26 | 29 | 28 | 29 | 30 | | |
 <br>
