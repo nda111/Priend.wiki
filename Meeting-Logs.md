@@ -1,5 +1,5 @@
 # April 6th, 2020
-## Agenda: Decide what to make, Overall project schedule
+## Agenda1: Decide what to make
 ### 1. Topic
 - [ ] Travel scheduler
 - [ ] ~~Diary~~
@@ -22,13 +22,14 @@
 - [x] Pet + Friend = Priend
 - [ ] ~Pet + With = Pith~~
 
-### 4. Overall schedule
+## Agenda2: Overall project schedule
+### 1. Overall schedule
 - Week 1:2 : Brainstorm
 - Week  :3 : Design app behavior, visual
 - Week 4:6 : Separate features
 - Week 7:9 : Debug, upload
 
-### 5. Roles before proposal presentation
+### 2. Roles before proposal presentation
 | Git wiki  | PPT       | Presentation |
 | :-------- | :-------- | :----------- |
 | 지안, 근혁 | 해원, 소영 | 근혁         |
@@ -89,7 +90,11 @@
 | Wiki          | PPT    | Wiki      | PPT           |
 | Server design | Server | Server    | Server design |
 
-### 8. Timeline
+<br>
+
+# April 13th, 2020
+## Agenda: Schedule detail process
+### 1. Timeline
 | From.       | To.        | Do.                                            |
 | ----------- | ---------- | :--------------------------------------------- |
 |             | April 3rd  | Form a team                                    |
