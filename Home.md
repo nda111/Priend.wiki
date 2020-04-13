@@ -4,7 +4,7 @@
 ### C. Collaborators
 <br>
 
-## Ⅱ. Proposal
+## Ⅱ. [Proposal](https://github.com/nda111/Priend/wiki/Proposal)
 ### A. Contents
 ### B. Targeting Consumer
 ### C. Key Features
