@@ -116,7 +116,7 @@
 # April 15th, 2020
 ## Agenda: Changing Contents, Key features
 ### 1. Changed Contents
-> weight graph
+> Weight graph
 - Entering Weight
 - Visualize weight change graph
 
