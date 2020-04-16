@@ -115,3 +115,20 @@
 
 # April 15th, 2020
 ## Agenda: Changing Contents, Key features
+### 1. Changed Contents
+> weight graph
+- Entering Weight
+- Visualize weight change graph
+
+> Community
+- Free bulletin boards, information only, used markets, cat bulletin boards, dog bulletin boards, etc.
+
+### 2. Changed Features
+> Pet Diary
+You can easily manage your pet's health and schedule with a diary.
+>Weight Graph
+-You can see the weight change of a pet at a glance.
+>Community
+-You can communicate with other pets and gain common sense related to pets.
+>Map
+-You can see information about nearby animal hospitals at a glance.
