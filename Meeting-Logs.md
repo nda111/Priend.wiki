@@ -110,3 +110,8 @@
 | June 11th   | June 27th  | Alpha test                                     |
 | June 28th   | July 2nd   | Redundant 5d                                   |
 |             | July 3rd   | Final presentation                             |
+
+<br>
+
+# April 15th, 2020
+## Agenda: Changing Contents, Key features
