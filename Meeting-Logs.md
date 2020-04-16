@@ -125,10 +125,10 @@
 
 ### 2. Changed Features
 > Pet Diary
-You can easily manage your pet's health and schedule with a diary.
->Weight Graph
--You can see the weight change of a pet at a glance.
->Community
--You can communicate with other pets and gain common sense related to pets.
->Map
--You can see information about nearby animal hospitals at a glance.
+- You can easily manage your pet's health and schedule with a diary.
+> Weight Graph
+- You can see the weight change of a pet at a glance.
+> Community
+- You can communicate with other pets and gain common sense related to pets.
+> Map
+- You can see information about nearby animal hospitals at a glance.
