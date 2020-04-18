@@ -54,7 +54,16 @@ People who living with companion animal(s)
 | Map | Server Design | Database | App settings |
 
 ## Timeline
-> Week 1-2: Decide on an Idea <br>
-> Week 3:   Design / App Action Design / Gui Design / Develop App Basic Features <br>
-> Week 4-6: Divide Features <br> 
-> Week 7-9: Debugging / Finishing / Upload <br>
+| From.       | To.        | Do.                                            |
+| ----------- | ---------- | :--------------------------------------------- |
+|             | April 3rd  | Form a team                                    |
+| April 4th   | April 13th | Established topic, detail, schedule            |
+| April 14th  | April 20th | Design architecture                            |
+| April 21st  | April 23rd | Design GUI, database(for architecture)         |
+| April 24th  | April 30th | Design components, database(for components)    |
+|             | April 27th | Prososal presentation                          |
+|             | May 1st    | Conform architecture, DB, interface, component |
+| May 4th     | June 10th  | Implementation, unit test                      |
+| June 11th   | June 27th  | Alpha test                                     |
+| June 28th   | July 2nd   | Redundant 5d                                   |
+|             | July 3rd   | Final presentation                             |
