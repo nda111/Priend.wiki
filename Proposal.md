@@ -1,20 +1,20 @@
 ## Contents
 ### Pet Diary <br>
 ```
-For recording pets' condition as video or picture <br>
-For leaving a vaccination record <br>
+For recording pets' condition as video or picture
+For leaving a vaccination record 
 ```
 ### Chart of Weight <br>
 ```
-For showing pets' weight changes in a chart form <br>
+For showing pets' weight changes in a chart form
 ```
-### Community System <br>
+### Community System 
 ```
-Community for sharing information of companion animals <br>
+Community for sharing information of companion animals
 ```
 ### Map <br>
 ```
-For helping users to find animal hospitals around users represented by a map <br>
+For helping users to find animal hospitals around users represented by a map 
 ```
 
 ## Targeting Consumer
