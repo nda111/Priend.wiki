@@ -61,7 +61,7 @@ People who living with companion animal(s)
 | April 14th  | April 20th | Design architecture                            |
 | April 21st  | April 23rd | Design GUI, database(for architecture)         |
 | April 24th  | April 30th | Design components, database(for components)    |
-|             | April 27th | Prososal presentation                          |
+|             | April 29th | Proposal presentation                          |
 |             | May 1st    | Conform architecture, DB, interface, component |
 | May 4th     | June 10th  | Implementation, unit test                      |
 | June 11th   | June 27th  | Alpha test                                     |
