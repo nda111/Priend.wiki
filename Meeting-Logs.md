@@ -130,3 +130,44 @@
 - You can communicate with other pets and gain common sense related to pets.
 > Map
 - You can see information about nearby animal hospitals at a glance.
+
+<br>
+
+# May 4th, 2020
+## Agenda: Conform interface/component, Division of development role
+### 1. Conform interface/component
+
+#### MAP
+- Class View
+- Class Hospital
+
+#### Calendar
+- abstract class MemoBase
+- class TextMemo extends MemoBase
+- class ImageMemo extends MemoBase
+- class WeightCommitionForm extends Form
+
+#### Community
+- class BoardGroup
+- class Board
+- class Post
+- class Comment
+
+#### Registration
+- class Animal Registration
+- class Password Matching 
+- class Group Registration 
+- class Joining 
+
+#### Home
+- class Static animal listings
+- class Home and Weight Control
+
+<br>
+
+### 2. Division of development role
+| 한지안  유근혁     | 박해원 이소영   |
+| :---------------- | :--------------|
+| Community         |      Home      |
+| Calendar          |      Map       |
+| Login & Register  |     Settings   |
