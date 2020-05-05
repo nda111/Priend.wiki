@@ -22,6 +22,16 @@
 | 12 | **[13](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-13th-2020)** | 14 | **[15](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-15th-2020)** | 16 | 17 | 18 |
 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
 | 26 | 29 | 28 | 29 | 30 | | |
+
+### May
+| SUN | MON | TUE | WED | THU | FRI | SAT |
+| --: | --: | --: | --: | --: | --: | --: |
+| | | | | | 1 | 2 |
+| 3 | **[4](https://github.com/nda111/Priend/wiki/Meeting-Logs#april-15th-2020)** | 5 | 6 | 7 | 8 | 9 |
+| 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+| 17 | 18 | 19 | 20 | 21 | 22 | 23 |
+| 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+| 31 | | | | | |
 <br>
 
 ## Ⅳ. Progress
