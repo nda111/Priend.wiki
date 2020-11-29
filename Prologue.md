@@ -1,14 +1,14 @@
 ## Project Title 
-> Pet + Friend = **Priend**
+> **토닥토닥** 프로젝트
 
 ## Project Description
-> Mobile application for well-being of companion animal their companion.<br>
-> 반려동물과 반려인의 건강하고 즐거운 생활을 위한 모바일 어플리케이션입니다.
+> Chat bot system for people who have an anxiety disorder<br>
+> 불안장애를 가진 사람들을 위한 챗봇 시스템
 
 ## Collaborators
 | ID         | Name                 | Email                      |
 | ---------- | :------------------- | :------------------------- |
-| 201736055  | Han-Jian(한지안)     | luckywon88@gmail.com       |
-| 201835462  | Park-Haewon(박해원)  | qkrgo_2@naver.com          |
-| 201835476  | Yu-Geunhyeok(유근혁) | nda111@naver.com           |
-| 201835490  | Lee-Soyoung (이소영) | icsy9127@naver.com         |
+| 201433686  | 서경호                |                            |
+| 201735848  | 안세훈                | ansehoon1999@gmail.com     |
+| 201835490  | 강민지                | aldalddl2007@gmail.co      |
+| 201835462  | 박해원                | qkrgo_2@naver.com          |
